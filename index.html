@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahyadri Quant Capital - Data-Driven Quantitative Trading</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Sahyadri Quant Capital</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#strategies" class="nav-link">Strategies</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#performance" class="nav-link">Performance</a>
+                <a href="#market-data" class="nav-link">Market Data</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#investor-login" class="nav-link investor-btn">Investor Login</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Live Market Ticker -->
+    <div class="market-ticker" id="market-ticker">
+        <div class="ticker-content">
+            <div class="ticker-item">
+                <span class="ticker-symbol">NIFTY</span>
+                <span class="ticker-price" id="nifty-price">25,199.6</span>
+                <span class="ticker-change positive" id="nifty-change">+126.4 (+0.5%)</span>
+            </div>
+            <div class="ticker-item">
+                <span class="ticker-symbol">SPY</span>
+                <span class="ticker-price" id="spy-price">$645.05</span>
+                <span class="ticker-change negative" id="spy-change">-3.87 (-0.6%)</span>
+            </div>
+            <div class="ticker-item">
+                <span class="ticker-symbol">AAPL</span>
+                <span class="ticker-price" id="aapl-price">$227.37</span>
+                <span class="ticker-change positive" id="aapl-change">+0.87 (+0.38%)</span>
+            </div>
+            <div class="ticker-item">
+                <span class="ticker-symbol">TSLA</span>
+                <span class="ticker-price" id="tsla-price">$238.59</span>
+                <span class="ticker-change negative" id="tsla-change">-4.12 (-1.7%)</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <div class="hero-background">
+                    <div class="financial-animation">
+                        <div class="data-stream" style="--delay: 0s;"></div>
+                        <div class="data-stream" style="--delay: 0.5s;"></div>
+                        <div class="data-stream" style="--delay: 1s;"></div>
+                        <div class="data-stream" style="--delay: 1.5s;"></div>
+                    </div>
+                </div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Sahyadri Quant Capital</h1>
+                    <p class="hero-tagline">Data-Driven Quantitative Trading for the Future</p>
+                    <p class="hero-description">Delivering advanced quantitative trading solutions with transparency and innovation through cutting-edge algorithms and rigorous risk management.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn--primary" onclick="navigateToSection('about')">Learn More</button>
+                        <button class="btn btn--outline" onclick="navigateToSection('contact')">Contact Us</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Sahyadri Quant Capital</h2>
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h3>Our Vision</h3>
+                        <p>To democratize quantitative trading through innovative technology and data-driven strategies, making institutional-quality investment solutions accessible to a broader market.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p>Delivering advanced quantitative trading solutions with transparency and innovation, leveraging cutting-edge machine learning and statistical models to generate consistent alpha.</p>
+
+                        <div class="company-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">2024</span>
+                                <span class="stat-label">Founded</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">₹10Cr+</span>
+                                <span class="stat-label">Assets Managed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">24.2%</span>
+                                <span class="stat-label">Annual Return</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-info">
+                            <h3>Swapnil Waghmare</h3>
+                            <p class="founder-title">Founder & Quant Researcher</p>
+                            <p class="founder-bio">Financial Engineer with expertise in algorithmic trading, machine learning, and risk management. Previously worked with leading investment banks developing quantitative strategies for institutional clients.</p>
+                            <div class="founder-expertise">
+                                <span class="expertise-tag">Machine Learning</span>
+                                <span class="expertise-tag">Algorithmic Trading</span>
+                                <span class="expertise-tag">Risk Management</span>
+                                <span class="expertise-tag">Financial Engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategies Section -->
+        <section id="strategies" class="section">
+            <div class="container">
+                <h2 class="section-title">Trading Strategies</h2>
+                <p class="section-description">Our quantitative strategies are built on rigorous statistical analysis and backtesting</p>
+                
+                <div class="strategies-grid">
+                    <div class="strategy-card">
+                        <div class="strategy-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Momentum Trading</h3>
+                        <p>Capturing price trends and momentum signals across multiple timeframes using advanced technical indicators and machine learning models.</p>
+                        <div class="strategy-metrics">
+                            <div class="metric">
+                                <span class="metric-value">18.2%</span>
+                                <span class="metric-label">Annual Return</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">1.85</span>
+                                <span class="metric-label">Sharpe Ratio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="strategy-card">
+                        <div class="strategy-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h3>Statistical Arbitrage</h3>
+                        <p>Market-neutral strategies exploiting statistical relationships between correlated securities with systematic risk management.</p>
+                        <div class="strategy-metrics">
+                            <div class="metric">
+                                <span class="metric-value">12.7%</span>
+                                <span class="metric-label">Annual Return</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">2.14</span>
+                                <span class="metric-label">Sharpe Ratio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="strategy-card">
+                        <div class="strategy-icon"><i class="fas fa-robot"></i></div>
+                        <h3>Machine Learning</h3>
+                        <p>AI-powered predictive models for alpha generation using deep learning and ensemble methods for pattern recognition.</p>
+                        <div class="strategy-metrics">
+                            <div class="metric">
+                                <span class="metric-value">21.5%</span>
+                                <span class="metric-label">Annual Return</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">1.92</span>
+                                <span class="metric-label">Sharpe Ratio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="strategy-card">
+                        <div class="strategy-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Risk Parity</h3>
+                        <p>Balanced risk allocation across asset classes to optimize risk-adjusted returns with dynamic hedging mechanisms.</p>
+                        <div class="strategy-metrics">
+                            <div class="metric">
+                                <span class="metric-value">14.8%</span>
+                                <span class="metric-label">Annual Return</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">1.76</span>
+                                <span class="metric-label">Sharpe Ratio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="risk-management">
+                    <h3>Risk Management Philosophy</h3>
+                    <div class="risk-grid">
+                        <div class="risk-item">
+                            <strong>Sharpe Ratio Target:</strong> > 1.5
+                        </div>
+                        <div class="risk-item">
+                            <strong>Maximum Drawdown:</strong> < 10%
+                        </div>
+                        <div class="risk-item">
+                            <strong>VaR Monitoring:</strong> Daily 95% VaR
+                        </div>
+                        <div class="risk-item">
+                            <strong>Position Sizing:</strong> Kelly Criterion
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-description">Comprehensive quantitative trading and research solutions</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-chart-area"></i></div>
+                        <h3>Quantitative Research</h3>
+                        <p>Custom strategy development, backtesting, and optimization using proprietary models and extensive market data analysis.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li>Strategy Development</li>
+                                <li>Backtesting & Optimization</li>
+                                <li>Risk Analysis</li>
+                                <li>Performance Attribution</li>
+                            </ul>
+                        </div>
+                        <div class="service-price">Contact for pricing</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+                        <h3>Trading Analytics</h3>
+                        <p>Real-time dashboards and performance monitoring systems with advanced risk metrics and portfolio analytics.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li>Real-time Dashboards</li>
+                                <li>Performance Monitoring</li>
+                                <li>Risk Analytics</li>
+                                <li>Custom Reports</li>
+                            </ul>
+                        </div>
+                        <div class="service-price">₹50,000/month</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-handshake"></i></div>
+                        <h3>Institutional Partnerships</h3>
+                        <p>White-label solutions for financial institutions including hedge funds, asset managers, and proprietary trading firms.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li>White-label Solutions</li>
+                                <li>Custom Integration</li>
+                                <li>Regulatory Compliance</li>
+                                <li>Ongoing Support</li>
+                            </ul>
+                        </div>
+                        <div class="service-price">Custom pricing</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-code"></i></div>
+                        <h3>API Services</h3>
+                        <p>Data feeds and trading signals via robust APIs with low-latency execution and comprehensive documentation.</p>
+                        <div class="service-features">
+                            <ul>
+                                <li>Market Data Feeds</li>
+                                <li>Trading Signals</li>
+                                <li>Portfolio Analytics</li>
+                                <li>24/7 Support</li>
+                            </ul>
+                        </div>
+                        <div class="service-price">₹25,000/month</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Performance Section -->
+        <section id="performance" class="section">
+            <div class="container">
+                <h2 class="section-title">Performance & Case Studies</h2>
+                <div class="disclaimer">
+                    <p><strong>Disclaimer:</strong> Past performance is not indicative of future results. All trading involves risk.</p>
+                </div>
+                
+                <div class="performance-overview">
+                    <div class="performance-metrics">
+                        <div class="metric-card">
+                            <h3>156.8%</h3>
+                            <p>Total Return</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>24.2%</h3>
+                            <p>Annualized Return</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>-8.4%</h3>
+                            <p>Max Drawdown</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>2.08</h3>
+                            <p>Sharpe Ratio</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>11.6%</h3>
+                            <p>Volatility</p>
+                        </div>
+                        <div class="metric-card">
+                            <h3>67.3%</h3>
+                            <p>Win Rate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+
+                <div class="benchmark-comparison">
+                    <h3>Benchmark Comparison</h3>
+                    <div class="comparison-table">
+                        <div class="comparison-row header">
+                            <span>Metric</span>
+                            <span>Sahyadri Quant</span>
+                            <span>NIFTY 50</span>
+                            <span>S&P 500</span>
+                        </div>
+                        <div class="comparison-row">
+                            <span>Annual Return</span>
+                            <span class="positive">24.2%</span>
+                            <span>12.1%</span>
+                            <span>10.8%</span>
+                        </div>
+                        <div class="comparison-row">
+                            <span>Sharpe Ratio</span>
+                            <span class="positive">2.08</span>
+                            <span>0.85</span>
+                            <span>0.92</span>
+                        </div>
+                        <div class="comparison-row">
+                            <span>Max Drawdown</span>
+                            <span class="positive">-8.4%</span>
+                            <span>-18.2%</span>
+                            <span>-15.6%</span>
+                        </div>
+                        <div class="comparison-row">
+                            <span>Volatility</span>
+                            <span class="positive">11.6%</span>
+                            <span>16.8%</span>
+                            <span>14.2%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Data Section -->
+        <section id="market-data" class="section">
+            <div class="container">
+                <h2 class="section-title">Live Market Data</h2>
+                <p class="section-description">Real-time market quotes and interactive charts</p>
+                
+                <div class="market-overview">
+                    <div class="market-card">
+                        <div class="market-header">
+                            <h3>SPY</h3>
+                            <span class="market-name">SPDR S&P 500</span>
+                        </div>
+                        <div class="market-price" id="spy-detail-price">$645.05</div>
+                        <div class="market-change negative" id="spy-detail-change">-3.87 (-0.6%)</div>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span>High: $648.92</span>
+                            </div>
+                            <div class="stat">
+                                <span>Low: $644.23</span>
+                            </div>
+                            <div class="stat">
+                                <span>Volume: 428.8M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <h3>AAPL</h3>
+                            <span class="market-name">Apple Inc.</span>
+                        </div>
+                        <div class="market-price" id="aapl-detail-price">$227.37</div>
+                        <div class="market-change positive" id="aapl-detail-change">+0.87 (+0.38%)</div>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span>High: $228.44</span>
+                            </div>
+                            <div class="stat">
+                                <span>Low: $225.12</span>
+                            </div>
+                            <div class="stat">
+                                <span>Volume: 41.3M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <h3>TSLA</h3>
+                            <span class="market-name">Tesla Inc.</span>
+                        </div>
+                        <div class="market-price" id="tsla-detail-price">$238.59</div>
+                        <div class="market-change negative" id="tsla-detail-change">-4.12 (-1.7%)</div>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span>High: $243.84</span>
+                            </div>
+                            <div class="stat">
+                                <span>Low: $237.12</span>
+                            </div>
+                            <div class="stat">
+                                <span>Volume: 52.9M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <h3>NIFTY</h3>
+                            <span class="market-name">Nifty 50</span>
+                        </div>
+                        <div class="market-price" id="nifty-detail-price">25,199.6</div>
+                        <div class="market-change positive" id="nifty-detail-change">+126.4 (+0.5%)</div>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span>High: 25,235.9</span>
+                            </div>
+                            <div class="stat">
+                                <span>Low: 25,089.3</span>
+                            </div>
+                            <div class="stat">
+                                <span>Volume: 1.25B</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="marketChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <p>Ready to explore quantitative trading opportunities? Contact us to discuss how we can help optimize your investment strategy.</p>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Office Location</strong>
+                                <p>Mumbai, Maharashtra, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@sahyadriquant.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="company">Company</label>
+                            <input type="text" class="form-control" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investor Login Section -->
+        <section id="investor-login" class="section">
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-form-section">
+                        <h2>Investor Portal</h2>
+                        <p>Access your portfolio dashboard with real-time analytics and performance metrics.</p>
+                        
+                        <form class="login-form" id="login-form">
+                            <div class="form-group">
+                                <label class="form-label" for="username">Username</label>
+                                <input type="text" class="form-control" id="username" name="username" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="password">Password</label>
+                                <input type="password" class="form-control" id="password" name="password" required>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full-width">Login</button>
+                        </form>
+                        
+                        <div class="login-features">
+                            <h3>Dashboard Features:</h3>
+                            <ul>
+                                <li><i class="fas fa-chart-line"></i> Real-time Portfolio Performance</li>
+                                <li><i class="fas fa-shield-alt"></i> Advanced Risk Analytics</li>
+                                <li><i class="fas fa-bell"></i> Custom Alerts & Notifications</li>
+                                <li><i class="fas fa-file-alt"></i> Detailed Performance Reports</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-preview">
+                        <h3>Dashboard Preview</h3>
+                        <div class="preview-card">
+                            <div class="preview-header">
+                                <h4>Portfolio Overview</h4>
+                                <span class="status status--success">Live</span>
+                            </div>
+                            <div class="preview-metrics">
+                                <div class="preview-metric">
+                                    <span class="metric-value">₹2,45,67,890</span>
+                                    <span class="metric-label">Total Value</span>
+                                </div>
+                                <div class="preview-metric">
+                                    <span class="metric-value positive">+18.7%</span>
+                                    <span class="metric-label">YTD Return</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sahyadri Quant Capital</h3>
+                    <p>Data-driven quantitative trading solutions with institutional-quality research and risk management.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Quantitative Research</a></li>
+                        <li><a href="#services">Trading Analytics</a></li>
+                        <li><a href="#services">Institutional Partnerships</a></li>
+                        <li><a href="#services">API Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Risk Disclosure</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sahyadri Quant Capital. All rights reserved.</p>
+                <p class="risk-warning"><strong>Risk Warning:</strong> Trading involves risk. This site is for informational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

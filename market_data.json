@@ -1,0 +1,34 @@
+{
+  "SPY": {
+    "price": 645.05,
+    "change": -3.87,
+    "changePercent": -0.6,
+    "high": 648.92,
+    "low": 644.23,
+    "volume": 42883043334
+  },
+  "AAPL": {
+    "price": 227.37,
+    "change": 0.87,
+    "changePercent": 0.38,
+    "high": 228.44,
+    "low": 225.12,
+    "volume": 41250000
+  },
+  "TSLA": {
+    "price": 238.59,
+    "change": -4.12,
+    "changePercent": -1.7,
+    "high": 243.84,
+    "low": 237.12,
+    "volume": 52890000
+  },
+  "NIFTY": {
+    "price": 25199.6,
+    "change": 126.4,
+    "changePercent": 0.5,
+    "high": 25235.9,
+    "low": 25089.3,
+    "volume": 1250000000
+  }
+}
